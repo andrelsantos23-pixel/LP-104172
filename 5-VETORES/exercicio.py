@@ -1,19 +1,22 @@
 import os
 os.system('cls')
 
-def inflacionar_preco(preco_produto):
-    if preco_produto >= 100:
-        resultado = preco_produto * 1.20 
-    else:
-        resultado = preco_produto * 1.10
-    return resultado
+def calcular_notas(lista_notas):
+    return sum(lista_notas) / len(lista_notas)
 
-print('= SOLICITANDO DADOS =')
-preco_produto = float(input('Digite o preco do produto: '))
+def mostrar_resultado(media, lista_notas):
+    print('\n= EXIBINDO.NOTAS=')
+    for nota in lista_notas:
+        print(f'Nota: {nota}')
 
-# Chamando a funcão.
-preco_inflacionado = inflacionar_preco(preco_produto)
+    print(f'nMédia: {media}')
 
-print('\n= EXIBINDO DADOS =')
-print(f'Preco inicial: R$ {preco_produto}')
-print(f'Preco inflacionado: R$ {preco_inflacionado}')
+lista_notas = []
+
+for i in range(3):
+    nota = float(input('Digite uma nota: '))
+    lista_notas. append (nota)
+
+media = calcular_notas(lista_notas)
+
+print(f'Media: {media}')
