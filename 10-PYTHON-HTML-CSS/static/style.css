@@ -1,0 +1,38 @@
+/* ZERAR AS CONFIGURAÇÕES DO NAVEGADOR */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.body-index{
+    background-image: url(./static/images/index-background.jpg);
+}
+
+.body-sobre{
+    background-image: url(./static/images/sobre-background.jpg);
+}
+
+.body-serviços{
+    background-image: url(./static/images/serviços-background.jpg);
+}
+
+body-index {
+background-image: url();
+}
+
+
+
+/* MUDA SOMENTE O TITULO */
+h1 {
+    font-size: 40px;
+    font-family: Verdana, sans-serif;
+    color: blue;
+}
